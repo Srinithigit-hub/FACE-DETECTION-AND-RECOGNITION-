@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FaceTrack – Face Recognition Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>🙂 FaceTrack</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#scan">Scan</a>
+      <a href="#features">Features</a>
+      <a href="#records">Records</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Smart Attendance with <span>Face Recognition</span></h2>
+      <p>No more paper registers. Just look at the camera and your attendance is marked.</p>
+      <a href="#scan" class="btn">Start Scanning</a>
+    </div>
+
+    <!-- Scan screen design -->
+    <div id="scan" class="scanner">
+      <div class="frame">
+        <span class="corner tl"></span>
+        <span class="corner tr"></span>
+        <span class="corner bl"></span>
+        <span class="corner br"></span>
+        <div class="face">🙂</div>
+        <div class="scan-line"></div>
+      </div>
+      <p class="status">● Face Detected – Srinithi S P</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <h2>How It Works</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">📷</div>
+        <h3>1. Capture</h3>
+        <p>The camera captures the student's face.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔍</div>
+        <h3>2. Detect</h3>
+        <p>The face is located in the image.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧠</div>
+        <h3>3. Recognize</h3>
+        <p>The face is matched with the student database.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✅</div>
+        <h3>4. Mark</h3>
+        <p>Attendance is saved automatically.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Records table -->
+  <section id="records" class="records">
+    <h2>Today's Attendance</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Roll No</th>
+          <th>Time</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Anitha R</td>
+          <td>IT001</td>
+          <td>09:02 AM</td>
+          <td><span class="badge present">Present</span></td>
+        </tr>
+        <tr>
+          <td>Karthik S</td>
+          <td>IT002</td>
+          <td>09:05 AM</td>
+          <td><span class="badge present">Present</span></td>
+        </tr>
+        <tr>
+          <td>Divya M</td>
+          <td>IT003</td>
+          <td>09:21 AM</td>
+          <td><span class="badge late">Late</span></td>
+        </tr>
+        <tr>
+          <td>Rahul K</td>
+          <td>IT004</td>
+          <td>–</td>
+          <td><span class="badge absent">Absent</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>UI designed by Srinithi S P 💜</p>
+  </footer>
+
+</body>
+</html>
